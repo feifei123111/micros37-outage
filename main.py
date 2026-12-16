@@ -23,6 +23,7 @@ STATUS = (
 )
 
 assert len(STATUS) <= 140
+assert "\n" not in STATUS, "one calm line, not two"
 
 
 def post() -> None:
